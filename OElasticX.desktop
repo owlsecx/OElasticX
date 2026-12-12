@@ -1,0 +1,13 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OElasticX
+Comment=Offline Elasticsearch / OpenSearch configuration security auditor
+Exec=OElasticX
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OElasticX;owlsec;security;elasticsearch;opensearch;xpack;tls;cors;audit;
+StartupNotify=true
