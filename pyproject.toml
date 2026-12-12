@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "oelasticx"
-version = "1.0.1"
+version = "1.0"
 description = "Offline Elasticsearch / OpenSearch configuration security auditor — exposure, TLS, auth, scripting, CORS, CIS-ES / CWE / ATT&CK mapping"
 readme = "README.md"
 requires-python = ">=3.8"
